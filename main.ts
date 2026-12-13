@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const entry =
-  "Zero stars: he keeps paying for a gym membership solely to sponsor the smoothie bar next door.";
+  "My wallet has great acoustics, though the moth living inside looks pretty depressed.";
 
 const byteLength = Buffer.byteLength(entry, "utf8");
 if (byteLength < 1 || byteLength > 199 || /[\r\n]/.test(entry)) {
